@@ -10,24 +10,19 @@ Gasgestookte pizzaovens bieden diverse voordelen ten opzichte van traditionele h
 
 * Temperatuurcontrole: Gasovens bieden nauwkeurige temperatuurregeling, wat zorgt voor consistente bakresultaten.
 
-![](https://nl.burnhard.com/products/fat-tony-gas-pizzaoven?variant=49154139357480#product-media-3)
-
-
 Ontdek de [Burnhard Fat Tony Pizzaoven](https://tc.tradetracker.net/?c=38240&m=12&a=481562&r=&u=%2Fproducts%2Ftony-gas-pizzaoven) 
 
 Een van de toppers in het assortiment van Burnhard is de TONY gas pizzaoven. Deze compacte en krachtige oven is ontworpen voor liefhebbers die op zoek zijn naar kwaliteit en gemak.
 
 **Hoogwaardige Materialen:** De TONY is vervaardigd met een roestvrijstalen interieur en een gepoedercoate stalen behuizing, wat zorgt voor duurzaamheid en optimale warmteopslag. 
-BURNHARD
 
 **L-vormige Brander:** De innovatieve L-vormige brander zorgt voor een efficiënte warmteverdeling, waardoor je pizza gelijkmatig bakt in slechts 90 seconden. 
-BURNHARD
 
 **Cordieriet Pizzasteen:** Met een dikte van 1,5 cm houdt de pizzasteen de warmte lang vast en geeft deze gelijkmatig af, ideaal voor een krokante bodem. 
-BURNHARD
 
 **Compact en Draagbaar:** Met afmetingen van 58,5 x 47,7 x 24,8 cm is de TONY eenvoudig te verplaatsen en perfect voor gebruik in elke tuin of op elk terras. 
-BURNHARD
+
+[Bekijk de Outdoor pizzaoven van Burnhard ](https://gaspizzaoven.nl/)
 
 ### Eenvoudige Installatie en Onderhoud
 
