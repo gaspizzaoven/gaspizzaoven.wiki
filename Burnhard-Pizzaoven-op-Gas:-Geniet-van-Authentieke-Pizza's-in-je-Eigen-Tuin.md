@@ -9,9 +9,9 @@ Gasgestookte pizzaovens bieden diverse voordelen ten opzichte van traditionele h
 * Eenvoudig in Gebruik: Geen gedoe met houtblokken of asresten; met een simpele draai aan de knop is de oven klaar voor gebruik.
 
 * Temperatuurcontrole: Gasovens bieden nauwkeurige temperatuurregeling, wat zorgt voor consistente bakresultaten.
-<iframe width="560" height="315" src="https://www.youtube.com/embed/K5C3S6OLSkA?si=LEzqfmgYPBwfgfBU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/K5C3S6OLSkA?si=LEzqfmgYPBwfgfBU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
+![](https://nl.burnhard.com/products/fat-tony-gas-pizzaoven?variant=49154139357480#product-media-3)
+
 
 Ontdek de [Burnhard Fat Tony Pizzaoven](https://tc.tradetracker.net/?c=38240&m=12&a=481562&r=&u=%2Fproducts%2Ftony-gas-pizzaoven) 
 
