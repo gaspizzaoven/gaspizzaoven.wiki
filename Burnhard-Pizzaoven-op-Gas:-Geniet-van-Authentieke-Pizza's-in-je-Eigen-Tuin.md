@@ -9,7 +9,9 @@ Gasgestookte pizzaovens bieden diverse voordelen ten opzichte van traditionele h
 * Eenvoudig in Gebruik: Geen gedoe met houtblokken of asresten; met een simpele draai aan de knop is de oven klaar voor gebruik.
 
 * Temperatuurcontrole: Gasovens bieden nauwkeurige temperatuurregeling, wat zorgt voor consistente bakresultaten.
-![Burnhard pizzaoven Fat Tony](Burnhard-pizzaoven-Fat-Tony-De-Ultieme-Buitenoven-voor-Perfecte-Pizzas-www.Gaspizzaoven.nl_.jpg)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/K5C3S6OLSkA?si=LEzqfmgYPBwfgfBU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/K5C3S6OLSkA?si=LEzqfmgYPBwfgfBU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
 
 Ontdek de [Burnhard Fat Tony Pizzaoven](https://tc.tradetracker.net/?c=38240&m=12&a=481562&r=&u=%2Fproducts%2Ftony-gas-pizzaoven) 
 
@@ -43,4 +45,4 @@ Voor meer informatie en specificaties, bezoek de officiële Burnhard Fat Tony Pi
 website: [Burnhard](https://tc.tradetracker.net/?c=38240&m=12&a=481562&r=&u=%2Fproducts%2Ftony-gas-pizzaoven)
 
 Wil je de TONY gas pizzaoven in actie zien? Bekijk dan de volgende video:
-`https://i.kickstarter.com/assets/044/856/364/7af73b8b1885984cbc1d47d480d1231c_original.gif?fit=scale-down&origin=ugc&q=92&width=680&sig=8XIZ9QkMG86Hqtt224h0gFFhsq14ZSU52CrXpoPd0y0%3D`
+
